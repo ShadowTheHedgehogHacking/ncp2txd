@@ -1,3 +1,6 @@
+> [!NOTE]
+> This program is archived. See [ShadowToolkit](https://github.com/ShadowTheHedgehogHacking/ShadowToolkit) instead.
+
 Old 2019/2022 util that supports Xbox and GC NCP txd extraction/repack
 
 Credit to Equillun (v1) and Rachus (v2)
